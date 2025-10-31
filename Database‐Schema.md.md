@@ -13,15 +13,4 @@
 | `deliveries` | 배송 상태 |
 
 ---
-
-## ERD (개략) 
-erDiagram
-    USERS ||--o{ ORDERS : creates
-    ORDERS ||--|{ ORDER_ITEMS : includes
-    PRODUCTS ||--o{ ORDER_ITEMS : contains
-    ORDERS ||--o| PAYMENTS : has
-    ORDERS ||--o| DELIVERIES : tracks
-
-
-
-
+ 
